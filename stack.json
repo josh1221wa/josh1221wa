@@ -1,0 +1,101 @@
+{
+  "generated": "2026-12-26T08:11:58.410Z",
+  "icons": [
+    "py",
+    "html",
+    "css",
+    "js",
+    "kotlin",
+    "c",
+    "tensorflow",
+    "sklearn",
+    "opencv",
+    "flask",
+    "bootstrap",
+    "githubactions",
+    "mongodb",
+    "pytorch",
+    "selenium",
+    "twitter",
+    "git"
+  ],
+  "languageRepos": {
+    "py": [
+      "100-Days-of-Python---Udemy",
+      "cat-dog-classifier",
+      "cli-task-manager",
+      "flipkart_scraper_mongodb",
+      "llm-rag-analysis",
+      "llm_clothes_model",
+      "llm_ehr",
+      "lstm-trading-price-predictor",
+      "orbital_solver",
+      "patient-management-system",
+      "python-microprojects",
+      "selenium-projects-suite",
+      "sms-spam-classifier",
+      "titanic-survival-classifier",
+      "tweet_data_analysis"
+    ],
+    "html": [
+      "anoiko",
+      "llm_ehr",
+      "results-webpage",
+      "webdev-suite"
+    ],
+    "kotlin": [
+      "anoiko"
+    ],
+    "js": [
+      "mail-merge-gapps-script",
+      "webdev-suite"
+    ],
+    "css": [
+      "python-microprojects",
+      "results-webpage",
+      "webdev-suite"
+    ],
+    "c": [
+      "todo-list"
+    ]
+  },
+  "toolRepos": {
+    "githubactions": [
+      "anoiko"
+    ],
+    "tensorflow": [
+      "cat-dog-classifier",
+      "lstm-trading-price-predictor",
+      "sms-spam-classifier"
+    ],
+    "opencv": [
+      "cat-dog-classifier",
+      "patient-management-system"
+    ],
+    "mongodb": [
+      "flipkart_scraper_mongodb"
+    ],
+    "pytorch": [
+      "llm-rag-analysis"
+    ],
+    "flask": [
+      "llm_ehr",
+      "python-microprojects"
+    ],
+    "bootstrap": [
+      "llm_ehr",
+      "python-microprojects"
+    ],
+    "sklearn": [
+      "lstm-trading-price-predictor",
+      "sms-spam-classifier",
+      "titanic-survival-classifier"
+    ],
+    "selenium": [
+      "selenium-projects-suite"
+    ],
+    "twitter": [
+      "tweet_data_analysis"
+    ]
+  }
+}
